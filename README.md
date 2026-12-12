@@ -201,5 +201,5 @@ Verified predictions from the reloaded Joblib pipeline:
 ## 11. Deployment Readiness
 
 
-- GitHub: TransactIQ Repository
+- GitHub: https://github.com/sahilghone29-cell/TransactIQ
 - Live deployment: https://transactiqq.streamlit.app

@@ -200,4 +200,6 @@ Verified predictions from the reloaded Joblib pipeline:
 
 ## 11. Deployment Readiness
 
-All source code, dependencies (`requirements.txt`), trained pipeline (`models/fraud_detection_pipeline.pkl`), documentation, and `.gitignore` use portable paths and require no external databases or API secrets. This project is **ready for manual GitHub repository upload and Streamlit Community Cloud deployment after review**.
+
+- GitHub: TransactIQ Repository
+- Live deployment: https://transactiqq.streamlit.app
